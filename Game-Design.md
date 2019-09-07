@@ -26,9 +26,10 @@ Welcome to the alchemist-adventure wiki!
 * HP Potion - Base + Herb.
 * Atk Potion - Base + Powder.
 * Cure Potion - Base + Herb/Powder + Venom.
-    [ e.g. water + herb = HP +2 potion.
-           wine + powder = Atk +3 for 1 turn.
-           oil + herb + venom = failed cure. ]
+ <br> e.g. </br>
+ <br>    water + herb = HP +2 potion.  </br>
+ <br>    wine + powder = Atk +3 for 1 turn.  </br>
+ <br>    oil + herb + venom = failed cure. ] </br>
 
 
 
