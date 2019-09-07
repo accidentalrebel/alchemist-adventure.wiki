@@ -1,7 +1,10 @@
 Welcome to the alchemist-adventure wiki!
 
-
-
+**Controls**
+Double tap the hero to give him a potion.
+<br />
+<br />
+-----
 **Ingredients**
 * Base
     * Water - the cheapest base, adds nothing to the potion effects.
@@ -30,7 +33,8 @@ Welcome to the alchemist-adventure wiki!
  <br>    water + herb = HP +2 potion.  </br>
  <br>    wine + powder = Atk +3 for 1 turn.  </br>
  <br>    oil + herb + venom = failed cure. ] </br>
-
+<br /><br />
+-----
 **Heroes**
 -_stat values still subject to change_
 <table style="width:100%">
@@ -89,7 +93,8 @@ Welcome to the alchemist-adventure wiki!
     <td>2</td>
   </tr>
 </table>
+<br />
+-----
+**Quests**
 
-**Controls**
-Double tap the hero to give him a potion.
 
