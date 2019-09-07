@@ -7,6 +7,9 @@ Welcome to the alchemist-adventure wiki!
     * Water - the cheapest base, adds nothing to the potion effects.
     * Wine - a fine wine, adds +2 to the potion effects.
     * Oil/Blood - obtained from the monster, adds either a positive or negative potion effect. 
+* Herb - a healing herb used for medical purposes.
+* Powder - [under construction]
+* Venom - obtained from the poisonous creatures, highly toxic.
 
 **Potions**
 * HP Potion - replenishes HP by +2.
