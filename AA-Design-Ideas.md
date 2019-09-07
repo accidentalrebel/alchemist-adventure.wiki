@@ -1,0 +1,1 @@
+Welcome to Alchemist Adventure Wiki!
