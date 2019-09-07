@@ -69,8 +69,10 @@ Double tap the hero to give him a potion.
     <td>3</td>
   </tr>
 </table>
+
+* Players will unlock more classes with their _fame_.
+
 <br />
-Players unlock more classes with their _fame_.
 
 **Enemies**
 -_stat values still subject to change_
@@ -126,6 +128,11 @@ Players unlock more classes with their _fame_.
 
 **Pseudo Code**
 1. Player selects a quest.
-2. Prep Phase
- * Player buys ingredients.
- * Random party is generated, Player may reroll twice OR reroll for a fee.
+2. Prep Phase -
+    * Player buys ingredients.
+    * Random party is generated, Player may reroll twice OR reroll for a fee.
+3. Player enters Battle -
+    * Turn order is established.
+    * Each hero attacks on their individual turns.
+    * Monster attacks on its turn.
+4. Player crafts potions - 
