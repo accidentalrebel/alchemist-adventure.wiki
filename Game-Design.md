@@ -32,7 +32,7 @@ Welcome to the alchemist-adventure wiki!
  <br>    oil + herb + venom = failed cure. ] </br>
 
 **Heroes**
-_stat values still subject to change_
+-_stat values still subject to change_
 <table style="width:100%">
   <tr>
     <th>Job Class</th>
@@ -64,7 +64,31 @@ _stat values still subject to change_
   </tr>
 </table>
 
-
+**Enemies**
+-_stat values still subject to change_
+<table style="width:100%">
+  <tr>
+    <th>Monster Type</th>
+    <th>HP</th>
+    <th>ATK</th>
+    <th>Status</th>
+    <th>Speed</th>
+  </tr>
+  <tr>
+    <td>Slime</td>
+    <td>20</td>
+    <td>1</td>
+    <td>-</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>Snake</td>
+    <td>50</td>
+    <td>2</td>
+    <td>-</td>
+    <td>2</td>
+  </tr>
+</table>
 
 **Controls**
 Double tap the hero to give him a potion.
