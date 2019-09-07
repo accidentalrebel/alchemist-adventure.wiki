@@ -8,9 +8,16 @@ Welcome to the alchemist-adventure wiki!
     * Wine - a fine wine, adds +2 to the potion effects.
     * Oil/Blood - obtained from the monster, adds either a positive or negative potion effect. 
 
+**Potions**
+* HP Potion - replenishes HP by +2.
+* Atk Potion - increases Atk for a turn by +1.
+* Cure Poison Potion - cures poison status.
+
 **Recipes** 
 * HP Potion - Base + Herb
 * Atk Potion - Base + Powder
 * Cure Potion - Base + Herb/Powder + Venom
+
+
 
 
