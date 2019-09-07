@@ -99,5 +99,23 @@ Double tap the hero to give him a potion.
 -----
 **Quests**
 <br />
-
+<table style="width:100%">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Party</th>
+    <th>Rewards</th>
+  </tr>
+  <tr>
+    <td>dungeon_1</td>
+    <td>"Dark-ish Dungeon"</td>
+    <td>"a pretty dark dungeon"</td>
+    <td>Hero Class</td>
+    <td> - cash<br />
+- fame<br />
+- items<br />
+</td>
+  </tr>
+</table>
 
