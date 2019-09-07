@@ -26,7 +26,7 @@ Double tap the hero to give him a potion.
 **Potions**
 * HP Potion - replenishes HP by +2.
 * Atk Potion - increases Atk for a turn by +1.
-* Cure Poison Potion - cures poison status.
+* Cure Poison - cures poison status.
 
 **Potion Recipes** 
 * HP Potion - Base + Herb.
@@ -99,6 +99,7 @@ Double tap the hero to give him a potion.
 -----
 **Quests**
 <br />
+* Select a quest from the Quest Board
 <table style="width:100%">
   <tr>
     <th>ID</th>
@@ -119,3 +120,10 @@ Double tap the hero to give him a potion.
   </tr>
 </table>
 
+-----
+
+**Pseudo Code**
+1. Player selects a quest.
+2. Prep Phase
+ * Player buys ingredients.
+ * Random party is generated, Player may reroll twice OR reroll for a fee.
