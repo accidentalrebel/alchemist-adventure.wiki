@@ -6,7 +6,7 @@ Welcome to the alchemist-adventure wiki!
 * Base
     * Water - the cheapest base, adds nothing to the potion effects.
     * Wine - a fine wine, adds +2 to the potion effects.
-    * Oil/Blood - obtained from the monster, adds either a positive or negative potion effect. 
+    * Oil/Blood - obtained from the monster, adds either a positive, normal or negative potion effect. 
 * Herb - a healing herb used for medical purposes.
 * Powder - [under construction]
 * Venom - obtained from the poisonous creatures, highly toxic.
@@ -23,10 +23,12 @@ Welcome to the alchemist-adventure wiki!
 * Cure Poison Potion - cures poison status.
 
 **Potion Recipes** 
-* HP Potion - Base + Herb
-* Atk Potion - Base + Powder
-* Cure Potion - Base + Herb/Powder + Venom
-
+* HP Potion - Base + Herb.
+* Atk Potion - Base + Powder.
+* Cure Potion - Base + Herb/Powder + Venom.
+    [ e.g. water + herb = HP +2 potion.
+           wine + powder = Atk +3 for 1 turn.
+           oil + herb + venom = failed cure. ]
 
 
 
