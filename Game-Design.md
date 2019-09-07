@@ -12,10 +12,10 @@ Welcome to the alchemist-adventure wiki!
 * Venom - obtained from the poisonous creatures, highly toxic.
 
 **Prices**
-Water 2G
-Wine 5G
-Herb 5G
-Powder 7G
+*Water 2G
+*Wine 5G
+*Herb 5G
+*Powder 7G
 
 **Potions**
 * HP Potion - replenishes HP by +2.
