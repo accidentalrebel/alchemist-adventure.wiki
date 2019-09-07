@@ -22,7 +22,7 @@ Welcome to the alchemist-adventure wiki!
 * Atk Potion - increases Atk for a turn by +1.
 * Cure Poison Potion - cures poison status.
 
-**Recipes** 
+**Potion Recipes** 
 * HP Potion - Base + Herb
 * Atk Potion - Base + Powder
 * Cure Potion - Base + Herb/Powder + Venom
