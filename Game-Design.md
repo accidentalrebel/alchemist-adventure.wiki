@@ -69,6 +69,8 @@ Double tap the hero to give him a potion.
     <td>3</td>
   </tr>
 </table>
+<br />
+Players unlock more classes with their _fame_.
 
 **Enemies**
 -_stat values still subject to change_
