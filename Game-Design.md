@@ -32,6 +32,7 @@ Welcome to the alchemist-adventure wiki!
  <br>    oil + herb + venom = failed cure. ] </br>
 
 **Heroes**
+_stat values still subject to change_
 <table style="width:100%">
   <tr>
     <th>Job Class</th>
