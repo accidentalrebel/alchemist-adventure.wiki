@@ -11,6 +11,12 @@ Welcome to the alchemist-adventure wiki!
 * Powder - [under construction]
 * Venom - obtained from the poisonous creatures, highly toxic.
 
+**Prices**
+Water 2G
+Wine 5G
+Herb 5G
+Powder 7G
+
 **Potions**
 * HP Potion - replenishes HP by +2.
 * Atk Potion - increases Atk for a turn by +1.
