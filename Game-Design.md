@@ -31,5 +31,40 @@ Welcome to the alchemist-adventure wiki!
  <br>    wine + powder = Atk +3 for 1 turn.  </br>
  <br>    oil + herb + venom = failed cure. ] </br>
 
+**Heroes**
+<table style="width:100%">
+  <tr>
+    <th>Job Class</th>
+    <th>HP</th>
+    <th>ATK</th>
+    <th>Status</th>
+    <th>Speed</th>
+  </tr>
+  <tr>
+    <td>Mage</td>
+    <td>3</td>
+    <td>7</td>
+    <td>-</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Knight</td>
+    <td>6</td>
+    <td>5</td>
+    <td>-</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>Archer</td>
+    <td>5</td>
+    <td>6</td>
+    <td>-</td>
+    <td>3</td>
+  </tr>
+</table>
 
+
+
+**Controls**
+Double tap the hero to give him a potion.
 
