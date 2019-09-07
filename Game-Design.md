@@ -1,9 +1,12 @@
 Welcome to the alchemist-adventure wiki!
+-----
+<br />
 
 **Controls**
+<br />
+
 Double tap the hero to give him a potion.
-<br />
-<br />
+
 -----
 **Ingredients**
 * Base
@@ -33,7 +36,6 @@ Double tap the hero to give him a potion.
  <br>    water + herb = HP +2 potion.  </br>
  <br>    wine + powder = Atk +3 for 1 turn.  </br>
  <br>    oil + herb + venom = failed cure. ] </br>
-<br /><br />
 -----
 **Heroes**
 -_stat values still subject to change_
@@ -93,8 +95,9 @@ Double tap the hero to give him a potion.
     <td>2</td>
   </tr>
 </table>
-<br />
+
 -----
 **Quests**
+<br />
 
 
