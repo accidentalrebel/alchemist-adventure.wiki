@@ -58,7 +58,7 @@ Welcome to the alchemist-adventure wiki!
 
 **Prices**
 * Water 2G
-* Wine 5G
+* Wine 7G
 * Herb 5G
 * Mushroom 7G
 
