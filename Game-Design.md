@@ -2,20 +2,54 @@ Welcome to the alchemist-adventure wiki!
 -----
 <br />
 
-**Controls**
-<br />
+**Pseudo Code**
+1. Player selects a quest.
+2. Prep Phase -
+    * Player buys ingredients.
+    * Random party is generated, Player may reroll twice OR reroll for a fee.
+3. Player enters Battle -
+    * Turn order is established.
+    * Each hero attacks on their individual turns.
+    * Monster attacks on its turn.
+4. Player crafts potions - 
+    * select ingredients from the inventory and combine them.
+    * [_add a minigame for mixing, like tapping OR select the procedure of alchemy._]
+    * cooldown for creating potions while cauldron is cleaned.
+5. Player gives a hero a potion by double tapping their icon.
 
-Double tap the hero to give him a potion.
+-----
+**Quests**
+<br />
+* Select a quest from the Quest Board
+<table style="width:100%">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Party</th>
+    <th>Rewards</th>
+  </tr>
+  <tr>
+    <td>dungeon_1</td>
+    <td>"Dark-ish Dungeon"</td>
+    <td>"a pretty dark dungeon"</td>
+    <td>Hero Class</td>
+    <td> - cash<br />
+- fame<br />
+- items<br />
+</td>
+  </tr>
+</table>
 
 -----
 **Ingredients**
-* Base
+* Base - used in all potions and determines the quality.
     * Water - the cheapest base, adds nothing to the potion effects.
     * Wine - a fine wine, adds +2 to the potion effects.
     * Oil/Blood - obtained from the monster, adds either a positive, normal or negative potion effect. 
 * Herb - a healing herb used for medical purposes.
 * Mushroom - a mysterious mushroom with strengthening properties.
-* Venom - obtained from the poisonous creatures, highly toxic.
+* Venom - obtained from poisonous creatures, highly toxic.
 
 **Prices**
 * Water 2G
@@ -101,38 +135,5 @@ Double tap the hero to give him a potion.
 </table>
 
 -----
-**Quests**
-<br />
-* Select a quest from the Quest Board
-<table style="width:100%">
-  <tr>
-    <th>ID</th>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Party</th>
-    <th>Rewards</th>
-  </tr>
-  <tr>
-    <td>dungeon_1</td>
-    <td>"Dark-ish Dungeon"</td>
-    <td>"a pretty dark dungeon"</td>
-    <td>Hero Class</td>
-    <td> - cash<br />
-- fame<br />
-- items<br />
-</td>
-  </tr>
-</table>
 
------
 
-**Pseudo Code**
-1. Player selects a quest.
-2. Prep Phase -
-    * Player buys ingredients.
-    * Random party is generated, Player may reroll twice OR reroll for a fee.
-3. Player enters Battle -
-    * Turn order is established.
-    * Each hero attacks on their individual turns.
-    * Monster attacks on its turn.
-4. Player crafts potions - 
