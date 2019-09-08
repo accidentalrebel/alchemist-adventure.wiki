@@ -17,7 +17,7 @@ Welcome to the alchemist-adventure wiki!
     * cooldown for creating potions while cauldron is cleaned.
 5. Player gives a hero a potion by double tapping their icon.
 6. Repeatedly support heroes until enemy is defeated.
-7. Obtain rewards -
+7. Show rewards screen and obtain -
     * cash for buying ingredients.
     * fame for unlocking new heroes.
     * items for _discovering new potions_*.
