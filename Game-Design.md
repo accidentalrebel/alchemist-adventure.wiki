@@ -13,9 +13,14 @@ Welcome to the alchemist-adventure wiki!
     * Monster attacks on its turn.
 4. Player crafts potions - 
     * select ingredients from the inventory and combine them.
-    * [_add a minigame for mixing, like tapping OR select the procedure of alchemy._]
+    * _add a minigame for mixing, like tapping OR select the procedure of alchemy OR measure ingredients.*_
     * cooldown for creating potions while cauldron is cleaned.
 5. Player gives a hero a potion by double tapping their icon.
+6. Repeatedly support heroes until enemy is defeated.
+7. Obtain rewards -
+    * cash for buying ingredients.
+    * fame for unlocking new heroes.
+    * items for _discovering new potions_*.
 
 -----
 **Quests**
@@ -72,7 +77,7 @@ Welcome to the alchemist-adventure wiki!
  <br>    oil + herb + venom = failed cure. ] </br>
 -----
 **Heroes**
--_stat values still subject to change_
+ _stat values still subject to change*_
 <table style="width:100%">
   <tr>
     <th>Job Class</th>
@@ -109,7 +114,7 @@ Welcome to the alchemist-adventure wiki!
 <br />
 
 **Enemies**
--_stat values still subject to change_
+ _stat values still subject to change*_
 <table style="width:100%">
   <tr>
     <th>Monster Type</th>
