@@ -85,28 +85,28 @@ Welcome to the alchemist-adventure wiki!
     <th>HP</th>
     <th>ATK</th>
     <th>Status</th>
-    <th>Speed</th>
+    <th>Speed/Timer</th>
   </tr>
   <tr>
     <td>Mage</td>
     <td>3</td>
     <td>7</td>
     <td>-</td>
-    <td>1</td>
+    <td>20secs</td>
   </tr>
   <tr>
     <td>Knight</td>
     <td>6</td>
     <td>5</td>
     <td>-</td>
-    <td>2</td>
+    <td>15secs</td>
   </tr>
   <tr>
     <td>Archer</td>
     <td>5</td>
     <td>6</td>
     <td>-</td>
-    <td>3</td>
+    <td>10secs</td>
   </tr>
 </table>
 
@@ -122,21 +122,21 @@ Welcome to the alchemist-adventure wiki!
     <th>HP</th>
     <th>ATK</th>
     <th>Status</th>
-    <th>Speed</th>
+    <th>Speed/Timer</th>
   </tr>
   <tr>
     <td>Slime</td>
     <td>20</td>
     <td>1</td>
     <td>-</td>
-    <td>2</td>
+    <td>18secs</td>
   </tr>
   <tr>
     <td>Snake</td>
     <td>50</td>
     <td>2</td>
     <td>-</td>
-    <td>2</td>
+    <td>18secs</td>
   </tr>
 </table>
 
